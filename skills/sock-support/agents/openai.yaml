@@ -1,0 +1,4 @@
+interface:
+  display_name: "SOCK Support"
+  short_description: "Troubleshoot SOCK collector incidents and prepare safe handoffs."
+  default_prompt: "Use $sock-support to diagnose this SOCK collector issue and identify the next safe check."

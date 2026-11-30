@@ -1,0 +1,4 @@
+interface:
+  display_name: "Splunk Stream Troubleshooting"
+  short_description: "Troubleshoot Splunk Stream data collection and delivery."
+  default_prompt: "Use $splunk-stream-troubleshooting to help me identify and troubleshoot my Splunk Stream issue using logs, configuration, and health data with secrets removed."

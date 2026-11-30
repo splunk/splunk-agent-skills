@@ -29,10 +29,15 @@ experiences.
 | [`ingestion-pipeline-design`](skills/ingestion-pipeline-design/SKILL.md) | Design implementation-ready Splunk ingestion pipelines from known source requirements without configuring, deploying, or mutating them. |
 | [`knowledge-object-governance`](skills/knowledge-object-governance/SKILL.md) | Give cited public Splunk knowledge-object governance guidance and assess user-authorized inventory, ownership, permissions, naming, lifecycle, lookup, and search-head comparison evidence without changing a deployment. |
 | [`license-and-capacity-planning-advisor`](skills/license-and-capacity-planning-advisor/SKILL.md) | Separate Splunk Enterprise entitlement lifecycle issues from measured license-capacity demand and produce a minimum-evidence, assumption-bounded, advisory-only plan grounded in current official Splunk documentation. |
+| [`otel-splunk-platform-troubleshooting-linux`](skills/otel-splunk-platform-troubleshooting-linux/SKILL.md) | Help Support and on-call engineers diagnose Linux Splunk OpenTelemetry Collector log and metrics delivery to Splunk Platform from sanitized, version-aware evidence without changing production. |
+| [`otel-splunk-platform-troubleshooting-windows`](skills/otel-splunk-platform-troubleshooting-windows/SKILL.md) | Help Support and on-call engineers diagnose Windows Splunk OpenTelemetry Collector log and metrics delivery to Splunk Platform from sanitized, version-aware evidence without changing production. |
 | [`report-authoring-specialist`](skills/report-authoring-specialist/SKILL.md) | Define evidence-bounded scheduled and ad hoc Splunk report contracts, readiness findings, acceptance checks, and owner routes without creating, running, changing, scheduling, or sending reports. |
 | [`search-and-dashboard-troubleshooter`](skills/search-and-dashboard-troubleshooter/SKILL.md) | Diagnose broken searches, reports, alerts, dashboards, and their dependencies from supplied evidence; isolate the first unsupported functional stage and define read-only validation and exact adjacent ownership without remediation. |
 | [`search-head-cluster-health-and-troubleshooting`](skills/search-head-cluster-health-and-troubleshooting/SKILL.md) | Assess Splunk Search Head Cluster captaincy, member health, replication, search availability, KV Store, deployer phases, drift, and rolling readiness without changing a deployment. |
 | [`search-performance-optimizer`](skills/search-performance-optimizer/SKILL.md) | Diagnose and improve one existing functional Splunk search from supplied SPL and runtime evidence while preserving semantics and separating query, workload, and platform concerns. |
+| [`soc4kafka-support`](skills/soc4kafka-support/SKILL.md) | Diagnose Splunk OpenTelemetry Collector for Kafka deployment, Kafka consumption, collector pipeline, HEC delivery, and performance issues from sanitized evidence, then prepare a safe, change-aware handoff without changing customer environments. |
+| [`sock-support`](skills/sock-support/SKILL.md) | Diagnose Splunk OpenTelemetry Collector for Kubernetes chart and collector incidents using sanitized evidence, official troubleshooting guidance, and change-aware handoffs. |
+| [`splunk-app-builder`](skills/splunk-app-builder/SKILL.md) | Guided builder for Splunk app extension points - dashboards, custom visualizations, modular/scripted inputs, custom search commands, custom REST endpoints, and splunklib.ai LLM agents. |
 | [`splunk-cloud-admin-copilot`](skills/splunk-cloud-admin-copilot/SKILL.md) | Read Splunk Cloud Platform ACS state, assess maintenance or restart readiness without changing it, and execute one explicitly approved IPv4 CIDR add or remove for one feature-specific IP allowlist through the documented public ACS provider. |
 | [`splunk-dashboard-converter`](skills/splunk-dashboard-converter/SKILL.md) | Convert classic Splunk Simple XML dashboards (version 1) into Dashboard Studio (version 2), preserve every SPL query verbatim, and return the Studio JSON definition to the caller. |
 | [`splunk-enterprise-administration-advisor`](skills/splunk-enterprise-administration-advisor/SKILL.md) | Read-only Splunk Enterprise administration advisor for routine local user, role, capability, configuration precedence, service ownership, maintenance readiness, and safe validation decisions grounded in current official Splunk documentation and sanitized supplied evidence. |
@@ -41,6 +46,9 @@ experiences.
 | [`splunk-product-question-navigator`](skills/splunk-product-question-navigator/SKILL.md) | Research current public Splunk sources to answer general product questions with citations, applicability, and explicit uncertainty or routing. |
 | [`splunk-search`](skills/splunk-search/SKILL.md) | Run bounded, read-only Splunk SPL searches through `splunkctl` and return compact, evidence-backed results without exposing credentials or flooding context. |
 | [`splunk-setup-page-builder`](skills/splunk-setup-page-builder/SKILL.md) | Build a certification-compliant first-run setup page for a Splunk app or add-on using the configurations REST endpoint and storage/passwords, avoiding the deprecated setup.xml mechanism. |
+| [`splunk-stream-troubleshooting`](skills/splunk-stream-troubleshooting/SKILL.md) | Help Splunk customers and Support engineers troubleshoot Stream issues using logs, configuration, and health data with secrets removed. Covers packet capture, Stream configuration, data forwarding, HEC connectivity, fields, the Stream UI, permissions, and Independent Stream Forwarder, and explains what to collect when engineering help is needed. |
+| [`troubleshoot-sc4s`](skills/troubleshoot-sc4s/SKILL.md) | Troubleshoot Splunk Connect for Syslog startup, listeners, ingestion, parsing, metadata, buffering, resource pressure, and management API access. Give focused collector checks with expected results, support operation without MCP, and hand external failures to the appropriate owner. |
+| [`troubleshoot-sc4snmp`](skills/troubleshoot-sc4snmp/SKILL.md) | Troubleshoot Splunk Connect for SNMP polling, walks, traps, discovery, SNMPv3 authentication, HEC delivery, inventory and profiles, scheduler and Redis, MongoDB, and MIB problems on MicroK8s or Docker Compose. Give focused operator-run checks with expected results, keep troubleshooting within SC4SNMP, and hand device, network, and Splunk-side failures to their owner. |
 | [`upgrade-and-security-readiness-router`](skills/upgrade-and-security-readiness-router/SKILL.md) | Classify Splunk version-change, advisory, vulnerability, compliance, and post-change incident requests and return exact non-mutating handoffs. |
 | [`upgrade-and-vulnerability-readiness-advisor`](skills/upgrade-and-vulnerability-readiness-advisor/SKILL.md) | Assess cited, evidence-labeled Splunk Enterprise and Splunk Cloud version, maintenance, and security-patch readiness without executing the change. |
 | [`upgrade-planning-and-execution-readiness`](skills/upgrade-planning-and-execution-readiness/SKILL.md) | Build cited, evidence-labeled Splunk Enterprise upgrade plans and Splunk Cloud support-assisted version-change readiness plans without performing or approving an upgrade. |
@@ -72,10 +80,15 @@ Available skill IDs:
 - `ingestion-pipeline-design`
 - `knowledge-object-governance`
 - `license-and-capacity-planning-advisor`
+- `otel-splunk-platform-troubleshooting-linux`
+- `otel-splunk-platform-troubleshooting-windows`
 - `report-authoring-specialist`
 - `search-and-dashboard-troubleshooter`
 - `search-head-cluster-health-and-troubleshooting`
 - `search-performance-optimizer`
+- `soc4kafka-support`
+- `sock-support`
+- `splunk-app-builder`
 - `splunk-cloud-admin-copilot`
 - `splunk-dashboard-converter`
 - `splunk-enterprise-administration-advisor`
@@ -84,6 +97,9 @@ Available skill IDs:
 - `splunk-product-question-navigator`
 - `splunk-search`
 - `splunk-setup-page-builder`
+- `splunk-stream-troubleshooting`
+- `troubleshoot-sc4s`
+- `troubleshoot-sc4snmp`
 - `upgrade-and-security-readiness-router`
 - `upgrade-and-vulnerability-readiness-advisor`
 - `upgrade-planning-and-execution-readiness`
@@ -95,7 +111,7 @@ List the skills before installing:
 npx skills add splunk/splunk-agent-skills --list
 ```
 
-Run one of these commands from a project root to copy all 32 skills for the
+Run one of these commands from a project root to copy all 40 skills for the
 selected agent:
 
 ```sh
@@ -121,11 +137,17 @@ agent. Read the selected `SKILL.md` before use; it defines the prerequisites,
 workflow, and safety boundaries for that skill.
 
 The `skills` CLI installs skill directories; it does not install external
-executables. The `splunk-cloud-admin-copilot` skill requires the separately
+executables. A Splunk Enterprise instance (local or Docker) to mount and test extensions against, and a Python 3.13 dev venv (uv) for linting and type-checking the app's Python.
+
+The `splunk-cloud-admin-copilot` skill requires the separately
 installed `acs` CLI, preconfigured for the exact deployment and environment.
 The skill never runs login or setup commands.
 
 `splunkctl` is a separate, optional dependency for this repository and the preferred path for supported Splunk API operations. Install it from https://github.com/splunk/splunkctl when desired. The `splunk-search` skill's live SPL execution path requires `splunkctl`; SPL authoring and explanation remain available without it.
+
+An SC4S deployment or sanitized collector evidence. Operator commands use the account, runtime, paths, and permissions that own the collector. Additional access for a specific check may require an authorized operator; blanket elevation is not required. An SC4S MCP connection is optional.
+
+An SC4SNMP deployment on MicroK8s or Docker Compose, or sanitized evidence from one. The operator runs every command with the account, namespace, and paths that own the deployment; the skill needs no direct cluster, host, or Splunk access.
 
 Then use the installed skill through your agent according to its normal skill
 invocation workflow.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Splunk App Builder"
+  short_description: "Build, mount, and debug Splunk app extension points — dashboards, custom visualizations, modular/scripted inputs, custom search commands, custom REST endpoints, and splunklib.ai LLM agents — using the Splunk Python SDK."
+  default_prompt: "Use $splunk-app-builder to build, mount, and debug this Splunk app extension, preferring the Splunk Python SDK (splunklib) and the least machinery that works."

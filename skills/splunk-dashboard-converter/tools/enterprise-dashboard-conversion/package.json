@@ -1,0 +1,16 @@
+{
+  "name": "@splunk/enterprise-dashboard-conversion",
+  "version": "1.31.0",
+  "description": "Parse and convert different versions of splunk dashboard definition.",
+  "author": "Splunk",
+  "license": "Apache-2.0",
+  "type": "module",
+  "files": [
+    "converter.mjs"
+  ],
+  "private": true,
+  "main": "converter.mjs",
+  "exports": {
+    ".": "./converter.mjs"
+  }
+}

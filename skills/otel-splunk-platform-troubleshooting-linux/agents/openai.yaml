@@ -1,0 +1,4 @@
+interface:
+  display_name: "OTel Linux Splunk Platform Troubleshooting"
+  short_description: "Diagnose Linux Collector logs and metrics delivery."
+  default_prompt: "Use $otel-splunk-platform-troubleshooting-linux to locate the earliest evidenced failure in my Linux OpenTelemetry Collector path and give me a read-only, secret-safe next step."

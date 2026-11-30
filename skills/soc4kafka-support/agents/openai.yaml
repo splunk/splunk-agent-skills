@@ -1,0 +1,4 @@
+interface:
+  display_name: "SOC4Kafka Support"
+  short_description: "Troubleshoot SOC4Kafka from sanitized evidence."
+  default_prompt: "Use $soc4kafka-support to diagnose this SOC4Kafka issue and identify the next safe check."
