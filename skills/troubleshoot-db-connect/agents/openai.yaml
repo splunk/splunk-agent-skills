@@ -1,0 +1,4 @@
+interface:
+  display_name: "Troubleshoot DB Connect"
+  short_description: "Guided DB Connect diagnosis, recovery, and escalations"
+  default_prompt: "Use $troubleshoot-db-connect to investigate my DB Connect issue, help me gather available evidence, and guide a verified fix or escalation."

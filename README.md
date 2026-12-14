@@ -47,6 +47,7 @@ experiences.
 | [`splunk-search`](skills/splunk-search/SKILL.md) | Run bounded, read-only Splunk SPL searches through `splunkctl` and return compact, evidence-backed results without exposing credentials or flooding context. |
 | [`splunk-setup-page-builder`](skills/splunk-setup-page-builder/SKILL.md) | Build a certification-compliant first-run setup page for a Splunk app or add-on using the configurations REST endpoint and storage/passwords, avoiding the deprecated setup.xml mechanism. |
 | [`splunk-stream-troubleshooting`](skills/splunk-stream-troubleshooting/SKILL.md) | Help Splunk customers and Support engineers troubleshoot Stream issues using logs, configuration, and health data with secrets removed. Covers packet capture, Stream configuration, data forwarding, HEC connectivity, fields, the Stream UI, permissions, and Independent Stream Forwarder, and explains what to collect when engineering help is needed. |
+| [`troubleshoot-db-connect`](skills/troubleshoot-db-connect/SKILL.md) | Troubleshoot Splunk DB Connect with guided resource collection, evidence-based diagnosis, version-matched remediation, recovery verification and escalation. Supports novice and limited-access users without mandatory source, Slack, Jira, shell, diagnostic bundles or MCP connections. |
 | [`troubleshoot-sc4s`](skills/troubleshoot-sc4s/SKILL.md) | Troubleshoot Splunk Connect for Syslog startup, listeners, ingestion, parsing, metadata, buffering, resource pressure, and management API access. Give focused collector checks with expected results, support operation without MCP, and hand external failures to the appropriate owner. |
 | [`troubleshoot-sc4snmp`](skills/troubleshoot-sc4snmp/SKILL.md) | Troubleshoot Splunk Connect for SNMP polling, walks, traps, discovery, SNMPv3 authentication, HEC delivery, inventory and profiles, scheduler and Redis, MongoDB, and MIB problems on MicroK8s or Docker Compose. Give focused operator-run checks with expected results, keep troubleshooting within SC4SNMP, and hand device, network, and Splunk-side failures to their owner. |
 | [`upgrade-and-security-readiness-router`](skills/upgrade-and-security-readiness-router/SKILL.md) | Classify Splunk version-change, advisory, vulnerability, compliance, and post-change incident requests and return exact non-mutating handoffs. |
@@ -98,6 +99,7 @@ Available skill IDs:
 - `splunk-search`
 - `splunk-setup-page-builder`
 - `splunk-stream-troubleshooting`
+- `troubleshoot-db-connect`
 - `troubleshoot-sc4s`
 - `troubleshoot-sc4snmp`
 - `upgrade-and-security-readiness-router`
@@ -111,7 +113,7 @@ List the skills before installing:
 npx skills add splunk/splunk-agent-skills --list
 ```
 
-Run one of these commands from a project root to copy all 40 skills for the
+Run one of these commands from a project root to copy all 41 skills for the
 selected agent:
 
 ```sh
@@ -137,7 +139,7 @@ agent. Read the selected `SKILL.md` before use; it defines the prerequisites,
 workflow, and safety boundaries for that skill.
 
 The `skills` CLI installs skill directories; it does not install external
-executables. A Splunk Enterprise instance (local or Docker) to mount and test extensions against, and a Python 3.13 dev venv (uv) for linting and type-checking the app's Python.
+executables. The `splunk-app-builder` skill requires a Splunk Enterprise instance (local or Docker) to mount and test extensions against, and a Python 3.13 dev venv (uv) for linting and type-checking the app's Python.
 
 The `splunk-cloud-admin-copilot` skill requires the separately
 installed `acs` CLI, preconfigured for the exact deployment and environment.
@@ -145,9 +147,11 @@ The skill never runs login or setup commands.
 
 `splunkctl` is a separate, optional dependency for this repository and the preferred path for supported Splunk API operations. Install it from https://github.com/splunk/splunkctl when desired. The `splunk-search` skill's live SPL execution path requires `splunkctl`; SPL authoring and explanation remain available without it.
 
-An SC4S deployment or sanitized collector evidence. Operator commands use the account, runtime, paths, and permissions that own the collector. Additional access for a specific check may require an authorized operator; blanket elevation is not required. An SC4S MCP connection is optional.
+The `troubleshoot-db-connect` skill requires a DB Connect symptom or question. Additional evidence and access are optional; operators use their existing permissions. Active tests and live changes need authorization for their specific effects and targets.
 
-An SC4SNMP deployment on MicroK8s or Docker Compose, or sanitized evidence from one. The operator runs every command with the account, namespace, and paths that own the deployment; the skill needs no direct cluster, host, or Splunk access.
+The `troubleshoot-sc4s` skill requires an SC4S deployment or sanitized collector evidence. Operator commands use the account, runtime, paths, and permissions that own the collector. Additional access for a specific check may require an authorized operator; blanket elevation is not required. An SC4S MCP connection is optional.
+
+The `troubleshoot-sc4snmp` skill requires an SC4SNMP deployment on MicroK8s or Docker Compose, or sanitized evidence from one. The operator runs every command with the account, namespace, and paths that own the deployment; the skill needs no direct cluster, host, or Splunk access.
 
 Then use the installed skill through your agent according to its normal skill
 invocation workflow.
